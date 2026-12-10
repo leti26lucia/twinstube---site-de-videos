@@ -10,8 +10,8 @@ color: pink;
 
  body {
  font-family: Courier, monospace;
-  background-color: #f4f4f4;
-                            }
+
+}
 
 header
 {
@@ -21,7 +21,22 @@ header
 display: flex;
 justify-content: space-between;
  align-items: center;
-                                                }
-
-                                                
 }
+
+header input {
+width: 40%;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 20px;
+}
+
+main {
+padding: 25px;
+}
+
+main h2 {
+margin-bottom: 20px;
+}
+}
+
+
