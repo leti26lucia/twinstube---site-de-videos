@@ -42,13 +42,17 @@ margin-bottom: 20px;
 display: flex;
 gap: 25px;
 flex-wrap: wrap;
+ width: 100%;
 }
 
-.video {
-width: 300px;
-}
+ .video {
+ flex: 1 1 250px;
+ max-width: 350px;
+  }
+
+
 
 .video img {
 width: 100%;
 }
-
+ 
