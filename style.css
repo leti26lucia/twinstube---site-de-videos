@@ -38,5 +38,17 @@ main h2 {
 margin-bottom: 20px;
 }
 
+.videos {
+display: flex;
+gap: 25px;
+flex-wrap: wrap;
+}
 
+.video {
+width: 300px;
+}
+
+.video img {
+width: 100%;
+}
 
