@@ -2,7 +2,7 @@
 color: pink;
  }
 
- * {
+ *{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -15,7 +15,7 @@ color: pink;
 
 header
 {
- background-color: white;
+ background-color: whitesmoke;
  padding: 20px;
 
 display: flex;
@@ -37,6 +37,6 @@ padding: 25px;
 main h2 {
 margin-bottom: 20px;
 }
-}
+
 
 
